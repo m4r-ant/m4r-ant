@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="assets/portfolio-banner.svg" alt="Marco Antonio Galindo Bendezú — Full Stack, Cloud Computing e IA aplicada" width="100%"/>
-  <h3>Estudiante de Ciencia de la Computación · UTEC</h3>
-  <p>7.º ciclo · Lima, Perú · Disponible para prácticas preprofesionales</p>
+  <img src="assets/portfolio-banner.svg" alt="Marco Antonio Galindo Bendezú — Estudiante de Ciencia de la Computación" width="100%"/>
+  <h3>Computer Science Student · UTEC</h3>
+  <p>Ciencia de la Computación · 7.º ciclo · Lima, Perú · Disponible para prácticas preprofesionales</p>
   <a href="https://www.linkedin.com/in/marco-antonio-galindo-bendezu-922a20363/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="mailto:marco.galindo.b@utec.edu.pe"><img alt="Contacto" src="https://img.shields.io/badge/Contacto-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"></a>
   <a href="https://github.com/m4r-ant?tab=repositories"><img alt="Repositorios" src="https://img.shields.io/badge/Repositorios-334155?style=for-the-badge&logo=github&logoColor=white"></a>
