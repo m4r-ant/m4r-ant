@@ -117,8 +117,9 @@ Código privado · información no confidencial disponible en entrevista.
 | Proyecto | Enfoque |
 | :--- | :--- |
 | 🚨 **Alerta UTEC** · [Backend](https://github.com/m4r-ant/Backend-Hacka) · [Frontend](https://github.com/m4r-ant/FrontHack) | Reporte de incidentes, AWS y comunicación en tiempo real |
-| 🎁 [**Amigo secreto y buffet**](https://github.com/m4r-ant/amigo-secreto-buffet) | MVP visual de organización de eventos |
-| ✈️ [**Gestión de aeropuerto**](https://github.com/m4r-ant/Sistema-de-Gesti-n-de-Aeropuerto) | Bases de datos y SQL |
+| 🎁 [**Amigo secreto y buffet**](https://github.com/m4r-ant/amigo-secreto-buffet) | Demo de sorteo sin autoasignaciones y reparto de aportes para un buffet |
+| ✈️ **Gestión de aeropuerto** · [Interfaz](https://github.com/m4r-ant/Front-BD) · [API](https://github.com/m4r-ant/Sistema-de-Gesti-n-de-Aeropuerto) | Demo de vuelos, reservas y check-in con Next.js, Spring Boot y una base ficticia H2 |
+| 🎭 [**Juego Impostor**](https://github.com/m4r-ant/JuegoImpostor) | Juego social con salas, turnos, votación y eventos en tiempo real mediante Socket.IO |
 | 🎮 [**Super Mario XYZ**](https://github.com/m4r-ant/Super-Mario-XYZ-) | Python y estructuras matriciales |
 
 <details>
