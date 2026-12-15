@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="980" height="218" viewBox="0 0 980 218" role="img" aria-labelledby="title desc">
-  <title id="title">Marco Antonio Galindo Bendezú | Software Engineering</title>
+  <title id="title">Marco Antonio Galindo Bendezú | Computer Science Student</title>
   <desc id="desc">Banner de portafolio en azul oscuro con acentos turquesa y violeta, motivos de código y una línea luminosa animada.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081526"/><stop offset=".55" stop-color="#11223D"/><stop offset="1" stop-color="#24174A"/></linearGradient>
@@ -20,7 +20,7 @@
     <path d="M0 214H980" stroke="url(#accent)" stroke-width="8"/>
     <g font-family="Segoe UI, Arial, sans-serif">
       <rect x="34" y="23" width="8" height="8" rx="2" fill="#2DD4BF"/>
-      <text x="52" y="31" fill="#A5F3FC" font-size="12.5" font-weight="700" letter-spacing="2.4">SOFTWARE ENGINEERING  /  PORTFOLIO</text>
+      <text x="52" y="31" fill="#A5F3FC" font-size="12.5" font-weight="700" letter-spacing="2.4">COMPUTER SCIENCE STUDENT  /  PORTFOLIO</text>
       <text x="33" y="87" fill="#F8FAFC" font-size="43" font-weight="700" letter-spacing="-.8">Marco Antonio</text>
       <text x="33" y="135" fill="#F8FAFC" font-size="43" font-weight="700" letter-spacing="-.8">Galindo Bendezú</text>
       <path d="M36 151H371" stroke="#293D57" stroke-width="3" stroke-linecap="round"/>
