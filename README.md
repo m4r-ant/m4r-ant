@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/portfolio-banner.svg" alt="Marco Antonio Galindo Bendezú — Estudiante de Ciencia de la Computación" width="100%"/>
   <h3>Computer Science Student · UTEC</h3>
-  <p>Ciencia de la Computación · 7.º ciclo · Lima, Perú · Disponible para prácticas preprofesionales</p>
+  <p>Ciencia de la Computación · 8.º ciclo (próximo a iniciar) · Lima, Perú · Disponible para prácticas preprofesionales</p>
   <a href="https://www.linkedin.com/in/marco-antonio-galindo-bendezu-922a20363/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="mailto:marco.galindo.b@utec.edu.pe"><img alt="Contacto" src="https://img.shields.io/badge/Contacto-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"></a>
   <a href="https://github.com/m4r-ant?tab=repositories"><img alt="Repositorios" src="https://img.shields.io/badge/Repositorios-334155?style=for-the-badge&logo=github&logoColor=white"></a>
@@ -9,7 +9,7 @@
 
 ## ✦ Sobre mí
 
-Desarrollo aplicaciones web, integro servicios backend y participo en el análisis de requerimientos para transformar necesidades reales en soluciones de software. Mi experiencia incluye proyectos académicos de cloud computing, desarrollo web corporativo, hackathons e iniciativas para pequeñas empresas.
+Soy estudiante de Ciencia de la Computación en UTEC con enfoque en desarrollo full stack. Construyo aplicaciones web y móviles, integro servicios backend y diseño soluciones con bases de datos relacionales. Mi experiencia incluye proyectos académicos de cloud computing, prototipos de negocio, desarrollo web corporativo y hackathons. Busco prácticas preprofesionales donde pueda aportar y seguir aprendiendo.
 
 ## ◈ Proyectos destacados
 
@@ -64,13 +64,69 @@ Proyecto académico colaborativo.
 ### 📦 Inventario y ventas
 <img alt="Proyecto privado" src="https://img.shields.io/badge/Proyecto%20privado-7C3AED?style=for-the-badge&logo=github&logoColor=white">
 
-Aplicación en desarrollo para digitalizar inventario, ventas y producción de una pequeña empresa.
+Prototipo en desarrollo para digitalizar inventario, ventas y producción de una pequeña empresa.
 
-**Enfoque:** gestión operativa y modelado de procesos.
+**Enfoque:** análisis funcional, flujos operativos, modelo relacional, permisos por rol y primera implementación web/API.
 
-`Full Stack` `Procesos de negocio`
+`Next.js` `TypeScript` `PostgreSQL` `Docker`
 
-Código privado · información no confidencial disponible en entrevista.
+Detalles no confidenciales disponibles en entrevista.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📱 Stock por turno
+<img alt="Aplicación móvil" src="https://img.shields.io/badge/Aplicaci%C3%B3n%20m%C3%B3vil-0277BD?style=for-the-badge&logo=flutter&logoColor=white">
+
+Prototipo móvil para registrar ventas, productos y reposiciones, con almacenamiento local y actualización del inventario.
+
+**Enfoque:** persistencia local, comunicación en tiempo real e integración con el backend.
+
+`Flutter` `Dart` `SQLite` `Drift` `GraphQL` `Phoenix Channels`
+
+Proyecto personal · código privado.
+
+</td>
+<td width="50%" valign="top">
+
+### 📅 Agenda de estudio
+<img alt="Full stack" src="https://img.shields.io/badge/Full%20stack-0F766E?style=for-the-badge">
+
+Prototipo de planificación académica con propuestas de horarios semanales y ajuste de fechas límite.
+
+**Enfoque:** diseño de endpoints y conexión entre interfaz y lógica de planificación.
+
+`React` `TypeScript` `Node.js` `REST API`
+
+Proyecto personal · código privado.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏠 Gestión de alquileres
+Aplicación web para gestionar cuotas, lecturas de medidores, pagos, deudas y calendario de cobros. Incluye autenticación y gestión de acceso por grupos.
+
+**Enfoque:** persistencia en la nube, permisos y preparación de datos de ejemplo para practicar análisis en Power BI.
+
+`JavaScript` `Firebase` `Firestore` `Power BI (básico)`
+
+[Repositorio ↗](https://github.com/m4r-ant/alquiler-casas)
+
+</td>
+<td width="50%" valign="top">
+
+### 🍹 Catálogo digital de juguería
+Prototipo de carta digital con selección de productos, armado de pedidos y enlace a WhatsApp con el mensaje preparado.
+
+**Enfoque:** experiencia responsive, catálogo configurable e integración de mapas.
+
+`HTML` `CSS` `JavaScript` `MapLibre`
+
+[Repositorio ↗](https://github.com/m4r-ant/Jugueria-catalogo)
 
 </td>
 </tr>
@@ -86,30 +142,37 @@ Código privado · información no confidencial disponible en entrevista.
 <img alt="CSS" src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white">
 <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-0891B2?style=for-the-badge&logo=tailwindcss&logoColor=white">
 
-**Backend, Cloud e IA**
+**Backend, datos, cloud e IA**
 
 <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+<img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white">
+<img alt="GraphQL" src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white">
+<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white">
 <img alt="REST API" src="https://img.shields.io/badge/REST%20API-0F766E?style=for-the-badge">
 <img alt="AWS" src="https://img.shields.io/badge/AWS-B45309?style=for-the-badge&logo=amazonwebservices&logoColor=white">
 <img alt="Firebase" src="https://img.shields.io/badge/Firebase-CA8A04?style=for-the-badge&logo=firebase&logoColor=white">
 <img alt="Gemini" src="https://img.shields.io/badge/Gemini-6254D9?style=for-the-badge&logo=googlegemini&logoColor=white">
 <img alt="Google AI Studio" src="https://img.shields.io/badge/Google%20AI%20Studio-4285F4?style=for-the-badge&logo=google&logoColor=white">
 
-**Herramientas y desarrollo web**
+**Desarrollo móvil y herramientas**
+
+<img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white">
+<img alt="Dart" src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white">
+<img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
 
 <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
 <img alt="GitHub" src="https://img.shields.io/badge/GitHub-334155?style=for-the-badge&logo=github&logoColor=white">
 <img alt="WordPress" src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white">
 <img alt="Elementor Pro" src="https://img.shields.io/badge/Elementor%20Pro-C02665?style=for-the-badge&logo=elementor&logoColor=white">
-<img alt="SQL básico" src="https://img.shields.io/badge/SQL%20b%C3%A1sico-475569?style=for-the-badge">
-<img alt="Excel intermedio" src="https://img.shields.io/badge/Excel%20intermedio-217346?style=for-the-badge">
+<img alt="SQL intermedio" src="https://img.shields.io/badge/SQL%20intermedio-475569?style=for-the-badge">
+<img alt="Microsoft Office avanzado" src="https://img.shields.io/badge/Office%20avanzado-217346?style=for-the-badge">
 
 ## ▸ Experiencia y formación
 
 | | Trayectoria |
 | :--- | :--- |
 | 💼 **Experiencia** | **Grupo Consigueventas Inversiones E.I.R.L.** · Practicante de desarrollo web (2 meses). Maquetación corporativa con WordPress y Elementor Pro, CSS, diseño responsive y configuración de plugins. |
-| 🎓 **Educación** | **UTEC** · Ciencia de la Computación, 7.º ciclo. Ingeniería de software, cloud computing, algoritmos y estructuras de datos. |
+| 🎓 **Educación** | **UTEC** · Ciencia de la Computación, 8.º ciclo (próximo a iniciar). Ingeniería de software, cloud computing, algoritmos y estructuras de datos. |
 | 🏆 **Actividades** | **DevFest Lima 2026** · Equipo D², Rikuy. **Disrupton** · Propuesta de subastas de verduras al por mayor para venta internacional. |
 
 ## ◇ Laboratorio de proyectos
@@ -125,7 +188,7 @@ Código privado · información no confidencial disponible en entrevista.
 <summary>Más sobre mi perfil</summary>
 
 - Análisis funcional: levantamiento de requerimientos, casos de uso y documentación.
-- Datos: SQL básico y Excel intermedio.
+- Datos: SQL intermedio, bases de datos relacionales, Microsoft Office avanzado y Power BI básico.
 - Idiomas: español nativo e inglés básico.
 - Los repositorios adicionales incluyen ejercicios y laboratorios académicos. Los prototipos no se presentan como sistemas de producción.
 
